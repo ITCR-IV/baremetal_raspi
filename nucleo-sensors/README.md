@@ -4,7 +4,7 @@ Proyecto generado con el [template de hello-nucleo-h7xx](https://github.com/anto
 
 Parte del proyecto 2 del curso Introducción a los Sistemas Embebidos.
 
-Programa de Rust para leer un sensor y comunicarlo por UART en una tarjeta Nucleo-H745ZI-Q.
+Programa de Rust para leer la temperatura de un sensor ISM330DHCX y mostrarla en un display de 7 segmentos (HT16K33) en una tarjeta Nucleo-H745ZI-Q.
 
 ## Requerimientos
 
